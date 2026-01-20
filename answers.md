@@ -57,4 +57,21 @@ Date:   Tue Jan 20 10:40:23 2026 -0500
     Initial commit
 
 9.
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+10.
+Nope
+
+11.
+An error pops up stating that it failed to push to main
+
+12.
+The changes made online showed up in my local copy
+
+13.
+.  ..  .git  .gitignore  README.md
+
 
